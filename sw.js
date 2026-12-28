@@ -1,4 +1,4 @@
-const CACHE = 'verulam-sleep-lab-v6';
+const CACHE = 'verulam-sleep-lab-v7';
 const SHELL = [
   './',
   './index.html',
